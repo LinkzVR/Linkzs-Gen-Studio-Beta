@@ -1,32 +1,46 @@
 # Linkz's Gen Studio Beta
 
-This repository is the download for the beta. It does not contain the source code.
+A Windows app for making images and short clips of your original characters. Upload a reference sheet for each character, write a scene, and generate with Grok Imagine, GPT Image, or a local ComfyUI setup on your own PC.
+
+**The beta is open to everyone.** You don't need a beta code, and there's no time limit.
+
+This repository holds the beta downloads. It doesn't contain the source code.
+
+**[⬇ Download the latest beta](https://github.com/LinkzVR/Linkzs-Gen-Studio-Beta/releases/latest)** · **[📖 Wiki](https://github.com/LinkzVR/Linkzs-Gen-Studio-Beta/wiki)** · **[🌐 linkzhq.com/studio](https://linkzhq.com/studio)**
 
 ## Download
 
 1. Open the [latest release](https://github.com/LinkzVR/Linkzs-Gen-Studio-Beta/releases/latest).
-2. Download `LinkzGenStudio.exe`.
-3. Double-click it.
-4. Enter the 8-digit code you were given. Without a valid code the program does not open. Exit is the only other choice. A valid code lasts 15 days from the moment it is entered. The time left is shown under the title. After 15 days the program asks for a new code.
+2. Download `LinkzGenStudio.exe`. It's a single file with no installer.
+3. Double-click it. The first time, Windows SmartScreen may say "Windows protected your PC" because the beta isn't code-signed yet. Click **More info**, then **Run anyway**.
 
-Microsoft Edge must already be installed. The program opens an Edge window. A display at 1920×1080 or smaller opens maximized. A larger display opens a 1920×1080 window.
+The welcome tour asks your character's name, and then you add an API key. Click **Getting Started Tutorial** in the menu, right under **Settings**, for a 3-minute walkthrough video.
 
-No Python install is required. Comfy, Ollama, and model weights are not inside the download. Those stay optional and can be installed from Requirements after you add an API key.
+Each release's notes list the EXE's SHA-256, so you can check your download with `Get-FileHash .\LinkzGenStudio.exe -Algorithm SHA256`.
 
-## Your files
+## What you need
 
-Keys, the character library, and logs stay on this PC in:
+- **Windows 10 or 11.** The app opens in its own Microsoft Edge window, and Edge is already on Windows.
+- **An xAI or OpenAI API key**, or a local ComfyUI install instead. The [API Keys](https://github.com/LinkzVR/Linkzs-Gen-Studio-Beta/wiki/API-Keys) page explains what each one costs.
 
-`%LOCALAPPDATA%\LinkzGenStudio`
-
-Replacing the EXE does not delete that folder.
+You don't need Python. A strong graphics card only matters if you run ComfyUI locally. ComfyUI, Ollama and model weights aren't part of the download; they're optional, and the app's **Requirements** page can set them up.
 
 ## Updates
 
-On startup the program reads `latest.json` in this repository. If the published version is newer, it shows the release page. Download the new EXE and run it. Your library stays where it is.
+The app checks this repository each time it starts. When there's a newer beta, a banner appears. Click **Install and restart**, and the app downloads the new EXE, checks its SHA-256 and restarts. `latest.json` in this repository is what the app reads for that check.
 
-The current beta is **0.6C.4**. Requirements scan the ComfyUI install that is running and name the model files still missing from its models folder. Codes are given out by Linkz. They are not listed in this repository. Generate, Animate, and Prompt Gen stay unavailable until an API key is saved or a local ComfyUI is installed. Get a key explains the API cost before the site opens. The title shows the beta version, and each open checks for a newer download.
+On a build older than 0.9B.11, download the latest EXE once by hand. After that the app updates itself.
+
+## Your files
+
+Your keys, character sheets, pictures and logs stay on your PC, in `%LOCALAPPDATA%\LinkzGenStudio`. Replacing or updating the EXE doesn't touch that folder. See [Privacy and Your Files](https://github.com/LinkzVR/Linkzs-Gen-Studio-Beta/wiki/Privacy-and-Your-Files).
+
+## Help
+
+- The **[wiki](https://github.com/LinkzVR/Linkzs-Gen-Studio-Beta/wiki)** covers every page of the app, local ComfyUI setup, and [troubleshooting](https://github.com/LinkzVR/Linkzs-Gen-Studio-Beta/wiki/Troubleshooting-and-FAQ).
+- The [Release History](https://github.com/LinkzVR/Linkzs-Gen-Studio-Beta/wiki/Release-History) page lists what changed in each beta.
+- For questions, feedback or bugs, message **linkz.vr** on Discord.
 
 ## License
 
-Personal testing only. See `LICENSE.txt`. Third-party pieces are listed in `THIRD-PARTY-NOTICES.txt`.
+The beta is for personal testing only; see `LICENSE.txt`. Third-party components are listed in `THIRD-PARTY-NOTICES.txt`. This project isn't affiliated with xAI, OpenAI or Anthropic.
